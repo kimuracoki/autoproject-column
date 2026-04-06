@@ -18,7 +18,7 @@ Neovim は Vim 互換のテキストエディタです。ターミナル上で�
 
 
 
-## Step 9: インストール
+## Neovim を入れて起動する
 
 macOS では Homebrew が手軽です。
 
@@ -30,7 +30,7 @@ brew install neovim
 
 
 
-## Step 10: 最小の設定
+## `init.lua` に一行だけ書く
 
 Neovim のユーザー設定は、多くの場合 `~/.config/nvim/init.lua` に置きます。
 
